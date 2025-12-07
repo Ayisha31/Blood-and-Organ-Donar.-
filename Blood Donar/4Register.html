@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donar Register</title>
+    
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+nav {
+    background: #c40000;
+    padding: 15px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    color: white;
+    width: auto;
+    
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 10px;
+    padding: 0;
+}
+nav ul li {
+    margin: 5px 10px;
+    font-weight: bold;
+}
+
+.search-box {
+    margin-left: auto;
+    padding: 7px 15px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 10px;
+    width: 180px;
+}
+
+.box{
+    width: 90%;
+    max-width: 700px;
+    background:white;
+    margin:40px auto;
+    padding:20px;
+    border:1px solid #ccc;
+}
+
+/* Left + Right */
+.row{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.left, .right{
+    flex:1;
+    padding:15px;
+}
+
+/* Input */
+input{
+    width:90%;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+/* Buttons */
+button{
+    background:#c00;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+}
+
+
+/* FOOTER */
+footer {
+    background: #c40000;
+    color: white;
+    padding: 40px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    text-align: center;
+}
+footer div {
+    width: 100%;
+    max-width: 250px;
+}
+footer a {
+    color: white;
+    text-decoration: none;
+}
+.copy {
+    text-align: center;
+    padding: 10px;
+    background: #900000;
+    color: white;
+}
+.footer-line{
+    width:100%;
+    /* height:0.1px; */
+    margin:20px auto;
+    background:#ffffff50;
+}
+/* ---------------------- */
+/* MOBILE RESPONSIVE CODE */
+/* ---------------------- */
+
+/* Phones ≤ 600px */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav ul {
+        justify-content: center;
+    }
+    .search-box {
+        margin: 10px auto 0;
+        width: 90%;
+    }
+/* 
+    .btn {
+        display: block;
+        width: 180px;
+        margin: 15px auto;
+        text-align: center;
+    } */
+
+
+    footer div {
+        text-align: center;
+    }
+}
+
+</style>
+
+</head>
+<body>
+     
+<!-- NAVBAR -->
+<nav>
+  
+   
+    <img src="1.png">
+    <ul>
+        <li><a href="1Home.html"><h2  style="color: rgb(237, 233, 233);">Home</h2></a></li>
+        <li><a href="9Why.html"><h2  style="color: rgb(237, 233, 233);">About Us</h2></a></li>
+        <li><a href="5Blood.html"><h2  style="color: rgb(237, 233, 233);">Looking For Blood</h2></a></li>
+        <li><a href="5Blood.html"><h2  style="color: rgb(237, 233, 233);">Organ Donation</h2></a></li>
+        <li><a href="8Locations.html"><h2  style="color: rgb(237, 233, 233);">Contact Us</h2></a></li>
+    </ul>
+    <input class="search-box" type="text" placeholder= "Search">
+     <a href="3Login.html"> <img src="con.webp" style="width:25px"></a>
+</nav>
+
+<div class="box">
+    <hr>
+
+    <div class="row">
+
+        
+        <div class="left" style="background:#eee;">
+            <p>Enter Mobile No :</p>
+            <input type="text" placeholder="Enter Mobile No"><button>Generate OTP</button>
+        </div>
+
+      
+        <div class="right">
+            <h4>Register Now</h4>
+            <p>✔ View/Add Your Donations</p>
+            <p>✔ Update Your Profile</p>
+            <p>✔ Manage Your Account</p>
+            <!-- <button>Register Now</button> -->
+             <button class="but"onclick="window.location='2DonarSignup.html'"><b>Register Now</b></button>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+    <div>
+        <h3>Quick Links</h3>
+        <p>Home</p>
+        <p>About</p>
+        <p>Looking For Blood</p>
+        <p>Blood Availability</p>
+        <p>Blood Bank Directory</p>
+    </div>
+
+    <div>
+        <h3>Services</h3>
+        <p>Donate Blood</p>
+        <p>Blood Donation Camps</p>
+        <p>Donor Login</p>
+        <p>Register VBD Camp</p>
+    </div>
+
+    <div>
+        <h3>Other Links</h3>
+        <p>Blood Bank Login</p>
+        <p>Add Blood Bank</p>
+    </div>
+
+    <div>
+        <h3>Contact Info</h3>
+        <p><img src="loc1.avif" width="20px"> Hyderabad, Telangana</p>
+        <p><img src="ph1.jpg" width="20px"> +91-869-011-0011</p>
+        <p><img src="mail.avif" width="25px"> bookingorgans@gmail.com</p>
+    </div>
+</footer>
+  <div class="footer-line"></div>
+
+<div class="copy">
+    © 2008–2025 Organs Booking Service. All Rights Reserved.
+    <img src="insta.avif" width="20px"> <img src="tw.jpg" width="20px"> 
+    <img src="x.avif" width="20px"> <img src="f.avif" width="25px">
+</div>
+
+
+</body>
+</html>

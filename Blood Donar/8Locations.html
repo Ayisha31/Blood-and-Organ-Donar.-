@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+
+    
+/* NAVBAR */
+nav {
+    background: #c40000;
+    padding: 15px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    color: white;
+    width: auto;
+    
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 10px;
+    padding: 0;
+}
+nav ul li {
+    margin: 5px 10px;
+    font-weight: bold;
+}
+
+.search-box {
+    margin-left: auto;
+    padding: 7px 15px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 10px;
+    width: 180px;
+}
+body{
+    font-family:Arial;
+    margin:0;
+    background:#f5f5f5;
+}
+.top{
+    background:white;
+    padding:15px;
+    color:#120404;
+    font-size:20px;
+}
+.container{
+    width:95%;
+    margin:auto;
+}
+.left-box{
+    width:200px;
+    background:#e5e5e5;
+    padding:15px;
+    float:left;
+    border-radius:5px;
+}
+.left-box h3{
+
+margin-top:0;
+}
+.left-box div{
+
+    padding:8px 0;
+    border-bottom:1px solid #ccc;
+}
+
+.right-box{
+    margin-left:230px;
+    background:#fff;
+    padding:15px;
+    border-radius:5px;
+}
+.left,.right{
+
+    width:20%
+}
+
+.card{
+    background:#fafafa;
+    padding:10px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:5px;
+}
+
+.btn{
+    padding:6px 12px;
+    border:0;
+    background:#c40000;
+    color:#fff;
+    border-radius:3px;
+    cursor:pointer;
+}
+.btn1{
+        background:#c40000;
+    
+    color: white;
+}
+
+.btn2{
+    background: orange;
+    color: #010101;
+}
+
+/* FOOTER */
+footer {
+    background: #c40000;
+    color: white;
+    padding: 40px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    text-align: center;
+}
+footer div {
+    width: 100%;
+    max-width: 250px;
+}
+footer a {
+    color: white;
+    text-decoration: none;
+}
+.copy {
+    text-align: center;
+    padding: 10px;
+    background: #900000;
+    color: white;
+}
+.footer-line{
+    width:100%;
+    /* height:0.1px; */
+    margin:20px auto;
+    background:#ffffff50;
+}
+/* ---------------------- */
+/* MOBILE RESPONSIVE CODE */
+/* ---------------------- */
+
+/* Phones ≤ 600px */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav ul {
+        justify-content: center;
+    }
+    .search-box {
+        margin: 10px auto 0;
+        width: 90%;
+    }
+/* 
+    .btn {
+        display: block;
+        width: 180px;
+        margin: 15px auto;
+        text-align: center;
+    } */
+
+
+    footer div {
+        text-align: center;
+    }
+}
+.but{
+    background: red;
+    color: white;
+    font-size:medium;
+}
+
+</style>
+</head>
+
+<body>
+
+
+     
+<!-- NAVBAR -->
+<nav>
+  
+   
+    <img src="1.png">
+    <ul>
+        <li><a href="1Home.html"><h2  style="color: rgb(237, 233, 233);">Home</h2></a></li>
+        <li><a href="9Why.html"><h2  style="color: rgb(237, 233, 233);">About Us</h2></a></li>
+        <li><a href="5Blood.html"><h2  style="color: rgb(237, 233, 233);">Looking For Blood</h2></a></li>
+        <li><a href="5Blood.html"><h2  style="color: rgb(237, 233, 233);">Organ Donation</h2></a></li>
+        <li><a href="8Locations.html"><h2  style="color: rgb(237, 233, 233);">Contact Us</h2></a></li>
+    </ul>
+    <input class="search-box" type="text" placeholder= "Search">
+     <a href="3Login.html"> <img src="con.webp" style="width:25px"></a>
+</nav>
+  
+    
+<!-- SEARCH BAR -->
+<br><br><div class="box search-area">
+      <div class="top"><b>Locations</b></div><br>
+    <input type="text" placeholder="New Zealand , Wellington Region, 87"><img src="loc1.avif" width="20px">
+    <button class="btn">Find</button>
+    <button><img src="filter.png" width="20px">Show Filters ▼</button>
+    <button>List <img src="list.png" width="15px"></button>
+    <button>Map <img src="map.jpg" width="20px"></button>
+</div>
+
+
+
+
+
+<div class="container">
+
+    <!-- LEFT SUMMARY BOX -->
+    <div class="left-box">
+        <h3>Summary</h3>
+        <div>Appointment</div>
+        <div><b><img src="loc1.avif" width="20px">Location</b></div>
+        <div>Date & Time</div>
+        <div>Review your booking</div>
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="right-box">
+
+        <h2>Find Locations</h2>
+
+        <!-- CARD 1 -->
+        <div class="card">
+            <div class="left">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7777.026676978816!2d80.12830300000002!3d12.93897!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525f09ce12e11f%3A0xf51316287f553611!2sNational%20Institute%20of%20Siddha!5e0!3m2!1sen!2sin!4v1765116678718!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+           <div class="right">
+            <h3> WEL Mobile - Chennai</h3>
+            <p>Queen Street Chapel, 541 Queen Street, Chennai</p>
+
+            <button class="btn1">Blood</button>
+            <button class="btn2">Organ</button>
+
+            <p><b>Next Available Date:</b> Wed, 25 May</p>
+
+            <button class="but"onclick="window.location='3Login.html'"><b>Login</b></button>
+            <!-- <button class="btn">Login</button> -->
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+            <div class="left">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7777.026676978816!2d80.12830300000002!3d12.93897!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525f09ce12e11f%3A0xf51316287f553611!2sNational%20Institute%20of%20Siddha!5e0!3m2!1sen!2sin!4v1765116678718!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            
+           <div class="right">
+            <h3>WEL Mobile - Delhi</h3>
+            <p>Queen Street Chapel, 541 Queen Street, Delhi</p>
+
+            <button class="btn1">Blood</button>
+            <button class="btn2">Organ</button>
+
+            <p><b>Next Available Date:</b> Sat, 29 May</p>
+
+            <button class="but"onclick="window.location='3Login.html'"><b>Login</b></button>
+
+            <!-- <button class="btn">Login</button> -->
+        </div>
+        </div>
+
+    </div>
+
+</div>
+<h2>Contact Details</h2>
+
+<b>Center For Development of Advanced Computing<br>
+C-56/1, Anusandhan Bhawan, Sector-62, Noida, Uttar Pradesh-201307<br>
+9650816031<br>
+eraktkosh[at]cdac[dot]in<br><br>
+
+For Administrative queries<br>
+Blood Cell, National Health Mission<br>
+Ministry of Health & Family Welfare, New Delhi-110011</b><br><br><br>
+
+
+
+<footer>
+    <div>
+        <h3>Quick Links</h3>
+        <p>Home</p>
+        <p>About</p>
+        <p>Looking For Blood</p>
+        <p>Blood Availability</p>
+        <p>Blood Bank Directory</p>
+    </div>
+
+    <div>
+        <h3>Services</h3>
+        <p>Donate Blood</p>
+        <p>Blood Donation Camps</p>
+        <p>Donor Login</p>
+        <p>Register VBD Camp</p>
+    </div>
+
+    <div>
+        <h3>Other Links</h3>
+        <p>Blood Bank Login</p>
+        <p>Add Blood Bank</p>
+    </div>
+
+    <div>
+        <h3>Contact Info</h3>
+        <p><img src="loc1.avif" width="20px"> Hyderabad, Telangana</p>
+        <p><img src="ph1.jpg" width="20px"> +91-869-011-0011</p>
+        <p><img src="mail.avif" width="25px"> bookingorgans@gmail.com</p>
+    </div>
+</footer>
+  <div class="footer-line"></div>
+
+<div class="copy">
+    © 2008–2025 Organs Booking Service. All Rights Reserved.
+    <img src="insta.avif" width="20px"> <img src="tw.jpg" width="20px"> 
+    <img src="x.avif" width="20px"> <img src="f.avif" width="25px">
+</div>
+
+
+
+
+</body>
+</html>
+
+</head>
+<body>
+    
+</body>
+</html>
